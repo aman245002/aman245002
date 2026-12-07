@@ -1,8 +1,3 @@
-<div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=28&pause=1000&color=00FF00&center=true&vCenter=true&width=600&height=100&lines=Hi+%F0%9F%91%8B%2C+I'm+Aman+Kumar+Sharma;Computer+Science+Student;Data+Science+%7C+Software+Development;Passionate+Problem+Solver" alt="Typing SVG" />
-</div>
-
-<p align="center"><b>Bhubaneswar, Odisha, India | Computer Science Student | Data Science | Software Development</b></p>
 
 <div align="center">
   <img src="https://komarev.com/ghpvc/?username=aman245002&label=Profile%20views&color=0e75b6&style=flat" alt="Profile Views" />
@@ -11,17 +6,6 @@
 <p align="center">
   <img src="https://i.postimg.cc/mkyMPrV7/mario-working.gif" alt="Mario Working" style="max-width: 100%; height: auto;">
 </p>
-
----
-
-## 👨‍💻 About Me
-I'm **Aman Kumar Sharma**, a Computer Science undergraduate at **C.V. Raman Global University** specializing in **Artificial Intelligence and Machine Learning (AI/ML)**. I thrive at the intersection of complex algorithmic logic and scalable full-stack application development.
-
-- ⚙️ **Current Role:** Systems Engineer Trainee at **Infosys Limited** (Winternship Program).
-- 🔭 **Exploring:** Advanced Deep Learning, **RAG (Retrieval-Augmented Generation)**, and Cloud-Native architectures.
-- 🚀 **Projects:** Building end-to-end applications from ML model training to **Azure/GCP** deployment.
-- 💡 **Goal:** Driving impactful change in healthcare and automation through intelligent software.
-- 🧠 **Mindset:** Enthusiast of clean code, high-stakes hackathons, and modular system design.
 
 ---
 
@@ -85,21 +69,6 @@ I'm **Aman Kumar Sharma**, a Computer Science undergraduate at **C.V. Raman Glob
 </p>
 
 ---
-
-## 🏆 Achievements
-- 🏅 **Cranes Varsity** – 1st Prize (Experiential Project-Based Learning)
-- 🌟 **Smart India Hackathon (2024, 2025)** – Selected for National Prototype Stage
-- 🤖 **IIT Bhubaneswar Pravaah ML Hackathon** – Finalist & Participation Certificate
-- 🚀 **Flipkart Grid 6.0 & Amazon HackOn** – Participation & Technical Challenge Clearances
-- 🛡️ **NHAI Road Safety Hackathon** – Recognized for innovative safety solution
-
----
-
-## 📜 Certifications
-- ☁️ **Google Cloud:** Foundations of Generative AI & Cloud Computing
-- 🚀 **START2025 (ISRO/IIRS):** Future of India's Space Exploration
-- 🎓 **Udemy:** Certified in AI, ML, Deep Learning, and Full-Stack Web Development
-
 ---
 
 ## 📫 Let's Connect!
